@@ -82,6 +82,9 @@ input, textarea, button {
 
 
 button {
+    position: absolute:
+    top: 55px;
+    left: 10px;
     margin-top: 20px;
     background: #4CAF50;
     color: white;
@@ -105,3 +108,21 @@ button:hover {
     color: white;
     font-size: 16px;
 }
+/* ===========================
+   ÍCONO FIJO SUPERIOR IZQUIERDO
+=========================== */
+.icono-fijo {
+    position: fixed;        /* Fijo en pantalla */
+    top: 15px;              /* Separado 15px desde arriba */
+    left: 15px;             /* Separado 15px desde la izquierda */
+    width: 50px;            /* Tamaño del icono */
+    height: 50px;
+    cursor: pointer;        /* Mano al pasar el ratón */
+    z-index: 1000;          /* Siempre visible encima del contenido */
+    transition: transform 0.3s ease;
+}
+
+.icono-fijo:hover {
+    transform: scale(1.1);  /* Efecto al pasar el ratón */
+}
+
